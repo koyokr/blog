@@ -1,4 +1,4 @@
-# serene v5.6.3
+# serene v6.0.0
 #
 # - docs: https://github.com/isunjn/serene/blob/latest/USAGE.md
 # - check for updates: https://github.com/isunjn/serene/releases
@@ -40,15 +40,25 @@ anchors = "on"
 
 [extra]
 
-sections = [
-  { name = "posts", path = "/posts", is_external = false },
-  # { name = "tags", path = "/tags", is_external = false },
-  # { name = "github", path = "https://github.com/<your-username>", is_external = true },
+nav = [
+  { name = "posts", path = "/posts" },
+  # { name = "tags", path = "/tags" },
+  # { name = "github", path = "https://github.com/<your-username>" },
 ]
+
+# If you don't want to display handle/bio/avatar, simply comment out that line
+name = "koyo"
+# handle = "koyokr"
+bio = "컴퓨터할줄모름"
+avatar = "img/avatar.jpg"
+links = [
+    { name = "GitHub", icon = "github", url = "https://github.com/koyokr" },
+]
+
 blog_section_path = "/posts"
 
 back_link_text = "Back" # Text of the back button
-force_theme = false # false | "light" | "dark"
+color_scheme = "auto" # "auto" | "light" | "dark"
 
 footer_copyright = "© 2025 koyo"
 footer_credits = true # Whether to show "Built with zola and serene" in footer
